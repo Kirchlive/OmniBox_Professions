@@ -2,14 +2,10 @@
 
 ## 2.3.0 (2026-12-27)
 
-New version number. The addon itself is the same as 2.1.0.
-
-## 2.1.0 (2026-12-27)
-
 First public release. Toolbox, the private beta, is now OmniBox Professions.
 
 **Data**
-- All profession data come from the game client and from projects that allow their use, see [NOTICE.txt](NOTICE.txt).
+- The whole profession database is built anew. All data come from the game client and from projects that allow their use, see [NOTICE.txt](NOTICE.txt).
 - Learn ranks, trainer fees and vendor prices as players saw them in Forever.
 - Recipes whose content is not in the game yet read UNAVAILABLE instead of naming a place.
 - Leveling routes calculated from these data.
