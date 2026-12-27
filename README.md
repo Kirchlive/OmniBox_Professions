@@ -8,9 +8,13 @@ It replaces Blizzard's profession window: recipes and their sources, materials a
 
 *The pictures show sample characters, a sample guild and loaded market data.*
 
-[Install](#install) · [First craft](#your-first-craft) · [Features](#features) · [In detail](#features-in-detail) · [Prices](#prices-and-profit) · [Settings](#settings) · [Commands](#commands) · [Limits](#limits) · [Questions](#questions) · [License](#license-and-credits)
+[CurseForge](https://www.curseforge.com/wow/addons/omnibox-professions) · [Install](#install) · [First craft](#your-first-craft) · [Features](#features) · [In detail](#features-in-detail) · [Prices](#prices-and-profit) · [Settings](#settings) · [Commands](#commands) · [Limits](#limits) · [Questions](#questions) · [License](#license-and-credits)
 
 ## Install
+
+**With an addon manager**: install [OmniBox Professions from CurseForge](https://www.curseforge.com/wow/addons/omnibox-professions). Updates come by themselves then.
+
+**By hand**:
 
 1. Download `OmniBox_Professions-2.3.0.zip` from the [latest release](https://github.com/Kirchlive/OmniBox_Professions/releases/latest) and unpack it.
 2. Place the folder `OmniBox_Professions` in `World of Warcraft/_forever_/Interface/AddOns/`. The file `OmniBox_Professions.toc` must sit directly inside it.
