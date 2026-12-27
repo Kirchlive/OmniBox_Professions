@@ -1,7 +1,7 @@
 ## Interface: 16001
 ## Title: |cff7dcfffOmniBox|r Professions
 ## Notes: Profession dashboard for WoW Forever: recipes, crafting queue, shopping list with vendor and Auction House buying, and 1-300 leveling guides. Open it with your profession key, the AddOns menu or /obp.
-## Version: 2.1.0
+## Version: 2.3.0
 ## Author: OmniBox Professions contributors
 ## X-License: MIT
 ## Category: Professions

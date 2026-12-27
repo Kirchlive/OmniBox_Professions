@@ -12,7 +12,7 @@ It replaces Blizzard's profession window: recipes and their sources, materials a
 
 ## Install
 
-1. Download `OmniBox_Professions-2.1.0.zip` from the [latest release](https://github.com/Kirchlive/OmniBox_Professions/releases/latest) and unpack it.
+1. Download `OmniBox_Professions-2.3.0.zip` from the [latest release](https://github.com/Kirchlive/OmniBox_Professions/releases/latest) and unpack it.
 2. Place the folder `OmniBox_Professions` in `World of Warcraft/_forever_/Interface/AddOns/`. The file `OmniBox_Professions.toc` must sit directly inside it.
 3. Start the game, or type `/reload` if you are already logged in.
 4. Press your profession key, click the minimap button or type `/obp`.
@@ -321,7 +321,7 @@ Type `/obp reset`.
 
 | | |
 |---|---|
-| Version | 2.1.0 |
+| Version | 2.3.0 |
 | Game | World of Warcraft: Forever, interface 16001 |
 | Languages | English, German |
 | Dependencies | none, no embedded libraries |
