@@ -1,0 +1,5 @@
+<Bindings>
+    <Binding name="OMNIBOX_PROFESSIONS_TOGGLE" header="OMNIBOX_PROFESSIONS" category="ADDONS">
+        OmniBoxProfessions.Window.Toggle()
+    </Binding>
+</Bindings>

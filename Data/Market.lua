@@ -1,0 +1,1 @@
+-- Auction prices are populated locally.

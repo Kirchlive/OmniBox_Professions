@@ -1,0 +1,82 @@
+OmniBox Professions - notices, attributions and sources
+
+OmniBox Professions is released under the MIT License (LICENSE.txt). The profession data are collected from the sources
+below, combined, checked against each other and written in OmniBox Professions' own format on 2026-12-27. Every source
+allows this use; its licence and credit are kept here. World of Warcraft content belongs to Blizzard Entertainment: these
+licences cover only what each source contributed.
+
+1. Game client of World of Warcraft: Forever, build 1.60.1.71619
+   Recipes, reagents, products, skill colours, teaching items, tools, stations, cooldowns, categories, item and zone
+   names, skill of herbs and ores, contents of the Merchant's Favor crates. Read from the client and its tables.
+   Used in: Data/Crafts, Learning, Requirements, Facilities, Orders, Rewards, Angling, Supplies and, for names and IDs, in
+   all other data files.
+
+2. EG Link output
+   Data from Efficient Games (https://efficient.games), licensed under CC BY 4.0
+   (https://creativecommons.org/licenses/by/4.0/).
+   Source: https://github.com/JIVESCORP/eg-link-output-wowf. Changed: builds merged, reduced to professions, other format.
+   Trainers with skill and price, vendors, quests, loot, gathering and fishing recorded by players of the live game.
+   Used in: Data/Teachers, Training, Acquisition, Destinations, RankDestinations, Identities, Supplies, Orders, Angling,
+   Routes.
+
+3. Polestar recordings
+   Data from Polestar (https://github.com/Polestar-Guides/polestar), data/codex/recorded.json, licensed under CC BY 4.0
+   (https://creativecommons.org/licenses/by/4.0/). Changed: only trusted rows, reduced to professions, other format.
+   Vendor goods and drops recorded by players. Nothing else of that repository is used.
+   Used in: Data/Acquisition, Supplies.
+
+4. Tradebook community scans (https://github.com/TankerALane/Tradebook)
+   MIT License, Copyright (c) 2026 Decoupled Lane Studio. Trainers and vendors recorded by players.
+   Used in: Data/Teachers, Training, Acquisition, Destinations, RankDestinations, Identities, Supplies, Routes.
+
+5. Tylesser - Data (https://github.com/Tylesser/TylesserData)
+   MIT License, Copyright (c) 2026 Tylesser. NPCs, trainers, vendors, quests and loot recorded by players.
+   Used in: the files of item 4.
+
+6. AllTheThings (https://github.com/ATTWoWAddon/AllTheThings), its World of Warcraft: Forever database
+   MIT License, Copyright (c) 2026 AllTheThings WoW Addon. Quests, drops, vendors, writs, crates, instances.
+   Used in: Data/Acquisition, Destinations, Teachers, Training, RankDestinations, Specializations, Identities, Supplies,
+   Orders, Rewards, Angling, Routes.
+
+   The MIT License of items 4 to 6:
+
+   Permission is hereby granted, free of charge, to any person obtaining a copy
+   of this software and associated documentation files (the "Software"), to deal
+   in the Software without restriction, including without limitation the rights
+   to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+   copies of the Software, and to permit persons to whom the Software is
+   furnished to do so, subject to the following conditions:
+
+   The above copyright notice and this permission notice shall be included in all
+   copies or substantial portions of the Software.
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.
+
+7. Leveling routes (Data/Routes.lua)
+   Own calculation from the data above, own texts.
+
+8. Forever Profession Master
+   by "OpenAI for the WoW Forever community"
+   OmniBox Professions is a from-scratch rebuild of it. Licence: MIT (its notice is kept in LICENSE.txt).
+
+9. Stat weights (Data/StatWeights.lua)
+   Own research of 2026-12-25: rounded weights from published stat priorities and own simulation runs on MythicSim
+   (https://mythicsim.com/wow-forever/stat-priority), compared with Naowh (https://naowh.gg/forever/stat-weights),
+   Sixty Upgrades, Wowhead and Icy Veins; usual raid splits from https://talentsforever.com. Only numbers were compared;
+   no text or code of these sites is used.
+
+10. Base prices (Data/BasePrices.lua)
+   Source: Blizzard Entertainment, World of Warcraft Game Data API. Auction House prices at the time of a release, free of
+   charge, not used by the addon after 28 days. The file is empty in the source repository.
+
+Thanks to AidVir for the ideas behind the market calculation (https://github.com/AidVir/wow-forever-favor); no code or data
+of that project is used.
+
+World of Warcraft is a trademark of Blizzard Entertainment, Inc. OmniBox Professions is not affiliated with or endorsed by
+Blizzard Entertainment or any of the projects named here.

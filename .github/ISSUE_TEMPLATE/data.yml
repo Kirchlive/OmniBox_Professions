@@ -1,0 +1,19 @@
+name: Wrong or missing data
+description: A trainer, vendor, drop, price or place is wrong, or you know a source that is missing
+labels: [data]
+body:
+  - type: input
+    id: recipe
+    attributes:
+      label: Recipe or item
+    validations: { required: true }
+  - type: textarea
+    id: seen
+    attributes:
+      label: What did you see in the game, and where?
+      description: Name of the NPC, zone, coordinates, price. Only what you saw yourself, please do not copy from other databases or addons.
+    validations: { required: true }
+  - type: input
+    id: side
+    attributes:
+      label: Faction and region

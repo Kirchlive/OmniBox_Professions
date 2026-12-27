@@ -1,0 +1,103 @@
+## Interface: 16001
+## Title: |cff7dcfffOmniBox|r Professions
+## Notes: Profession dashboard for WoW Forever: recipes, crafting queue, shopping list with vendor and Auction House buying, and 1-300 leveling guides. Open it with your profession key, the AddOns menu or /obp.
+## Version: 2.1.0
+## Author: OmniBox Professions contributors
+## X-License: MIT
+## Category: Professions
+## Category-deDE: Berufe
+## X-Category: Professions
+## IconTexture: Interface\AddOns\OmniBox_Professions\Media\Logo
+## SavedVariables: OmniBoxProfessionsDB
+## SavedVariablesPerCharacter: OmniBoxProfessionsCharDB
+## AddonCompartmentFunc: OmniBoxProfessions_OnAddonCompartmentClick
+## AddonCompartmentFuncOnEnter: OmniBoxProfessions_OnAddonCompartmentEnter
+## AddonCompartmentFuncOnLeave: OmniBoxProfessions_OnAddonCompartmentLeave
+## OptionalDeps: ForeverProfessionMaster
+
+# Core (Config first: creates the namespace)
+Core\Config.lua
+Locales\Locale.lua
+Locales\deDE.lua
+Core\Core.lua
+Core\Settings.lua
+Core\Utils.lua
+Core\Commands.lua
+
+# OmniBox Professions Data 3. Shared read-only domains and query services.
+Data\Core.lua
+Data\Disciplines.lua
+Data\Crafts.lua
+Data\Learning.lua
+Data\Requirements.lua
+Data\Estimates.lua
+Data\Training.lua
+Data\RankDestinations.lua
+Data\Teachers.lua
+Data\Acquisition.lua
+Data\Destinations.lua
+Data\Supplies.lua
+Data\Orders.lua
+Data\Rewards.lua
+Data\Angling.lua
+Data\Routes.lua
+Data\Facilities.lua
+Data\Identities.lua
+Data\Market.lua
+Data\BasePrices.lua
+Data\Stations.lua
+Data\Recipes.lua
+Data\Specializations.lua
+Data\StatWeights.lua
+Data\Sources.lua
+
+# Modules (logic, no frames of their own except event owners)
+Modules\Session.lua
+Modules\Recipes.lua
+Modules\Spec.lua
+Modules\Cooldowns.lua
+Modules\Guild.lua
+Modules\GuildDirectory.lua
+Modules\GuildSourcesA.lua
+Modules\GuildSourcesB.lua
+Modules\GuildDelta.lua
+Modules\GuildSourcesC.lua
+Modules\GuildAllForOne.lua
+Modules\MapPins.lua
+Modules\Materials.lua
+Modules\Queue.lua
+Modules\EnchantMatch.lua
+Modules\EnchantTrade.lua
+Modules\Shopping.lua
+Modules\Market.lua
+Modules\Auction.lua
+Modules\PriceShare.lua
+Modules\Disenchant.lua
+Modules\Guide.lua
+Modules\Money.lua
+Modules\Writs.lua
+Modules\Favor.lua
+Modules\Fishing.lua
+Modules\Gear.lua
+
+# UI (Widgets and Window before the pages that register into them)
+UI\Widgets.lua
+UI\List.lua
+UI\Header.lua
+UI\GearTooltip.lua
+UI\Window.lua
+UI\Detach.lua
+UI\Launcher.lua
+UI\CraftPage.lua
+UI\QueueWindow.lua
+UI\ShoppingPage.lua
+UI\GuildPage.lua
+UI\Spec.lua
+UI\Mats.lua
+UI\AuctionDialog.lua
+UI\EnchantTrade.lua
+UI\Trainer.lua
+UI\GuidePage.lua
+UI\Cooldowns.lua
+UI\MarketPage.lua
+UI\SettingsPage.lua
