@@ -1,4 +1,4 @@
-<h1 align="center"><img src="Docs/media/logo.png" width="72" alt=""><br>OmniBox Professions</h1>
+<h1 align="center"><img src="Docs/media/logo.png" width="96" alt="OmniBox Professions logo"><br>OmniBox Professions</h1>
 
 **One window for all twelve professions in World of Warcraft: Forever, from the recipe through the shopping list to the finished craft.**
 
@@ -8,7 +8,7 @@ It replaces Blizzard's profession window: recipes and their sources, materials a
 
 *The pictures show sample characters, a sample guild and loaded market data.*
 
-[Install](#install) · [First craft](#your-first-craft) · [30 features](#30-features-at-a-glance) · [In detail](#features-in-detail) · [Prices](#prices-and-profit) · [Settings](#settings) · [Commands](#commands) · [Limits](#limits) · [Questions](#questions) · [License](#license-and-credits)
+[Install](#install) · [First craft](#your-first-craft) · [Features](#features) · [In detail](#features-in-detail) · [Prices](#prices-and-profit) · [Settings](#settings) · [Commands](#commands) · [Limits](#limits) · [Questions](#questions) · [License](#license-and-credits)
 
 ## Install
 
@@ -38,7 +38,7 @@ To remove OmniBox, delete the folder. Blizzard's window is back at the next star
 3. Visit the Auction House or a vendor. The list opens beside it, each click on **BUY** buys what is needed.
 4. Go to the anvil, fire or loom the recipe asks for and click **CRAFT QUE**. One click makes the whole amount of an entry.
 
-## 30 features at a glance
+## Features
 
 1. **Favorites list** – recipes of all professions in one list
 2. **Crafting queue** – one click makes the whole amount of an entry
