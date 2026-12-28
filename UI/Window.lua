@@ -137,7 +137,7 @@ local function CreateCard(sidebar)
     UI.AlignToIcon(card.icon, card.name, card.skill, { card, "RIGHT", -8 })
     card:SetScript("OnClick", function(self)
         Window.SelectProfession(self.profession.key)
-        if Window.Tab() == "COOLDOWNS" then Window.SetTab("CRAFT") end
+        if Window.Tab() == "COOLDOWNS" or Window.Tab() == "CONSUMABLES" then Window.SetTab("CRAFT") end
     end)
 
     UI.Hover(card, CardTooltip, function(self) return self.profession.color end, function(self)
@@ -356,7 +356,7 @@ local function CreateStartupButton()
     return button
 end
 
-local HEADER_PAGES = { SETTINGS = true, COOLDOWNS = true }
+local HEADER_PAGES = { SETTINGS = true, COOLDOWNS = true, CONSUMABLES = true }
 local tabBeforeSettings
 
 local function ContextTab(key)
@@ -396,7 +396,7 @@ LayoutTabs = function()
         def.tab:SetShown(visible)
         def.tab:ClearAllPoints()
         if inHeader then
-            if def.key == "COOLDOWNS" then def.tab:SetWidth(width) end
+            if def.key == "COOLDOWNS" or def.key == "CONSUMABLES" then def.tab:SetWidth(width) end
             if def.key == "SETTINGS" then def.tab:SetPoint("RIGHT", frame.close, "LEFT", -8, 0) end
             if def.key == "SETTINGS" and not frame.defaultUI then
                 local button = UI.Button(frame.header, "", 30, 30, function() TB.Session.ShowDefaultUI() PaintDefault() end)
@@ -415,8 +415,9 @@ LayoutTabs = function()
     end
 
     local tracker, last = pages.COOLDOWNS and pages.COOLDOWNS.tab, frame.defaultUI
+    local consumables = pages.CONSUMABLES and pages.CONSUMABLES.tab
     if last then
-        for _, element in ipairs({ frame.startupButton or false, tracker or false, frame.themeDropdown }) do
+        for _, element in ipairs({ frame.startupButton or false, tracker or false, consumables or false, frame.themeDropdown }) do
             if element then
                 element:ClearAllPoints()
                 element:SetPoint("RIGHT", last, "LEFT", element == tracker and -24 or -8, 0)
@@ -520,7 +521,7 @@ local function CreateHeader()
     UI.ExactFont(name, TB.FONT_SIZES.windowTitle - PRODUCT_SHRINK)
     name:SetText(product)
     local subtitle = UI.Label(header, 10, C.muted)
-    subtitle:SetText("FOREVER PROFESSIONS ASSISTANT")
+    subtitle:SetText("FOREVER CRAFT COMPANION")
     frame.logo, frame.title, frame.product, frame.subtitle = logo, title, name, subtitle
 
     UI.AlignToIcon(logo.body, title, subtitle)

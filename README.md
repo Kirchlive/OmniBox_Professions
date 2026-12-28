@@ -16,7 +16,7 @@ It replaces Blizzard's profession window: recipes and their sources, materials a
 
 **By hand**:
 
-1. Download `OmniBox_Professions-2.3.0.zip` from the [latest release](https://github.com/Kirchlive/OmniBox_Professions/releases/latest) and unpack it.
+1. Download the zip file from the [latest release](https://github.com/Kirchlive/OmniBox_Professions/releases/latest) and unpack it.
 2. Place the folder `OmniBox_Professions` in `World of Warcraft/_forever_/Interface/AddOns/`. The file `OmniBox_Professions.toc` must sit directly inside it.
 3. Start the game, or type `/reload` if you are already logged in.
 4. Press your profession key, click the minimap button or type `/obp`.
@@ -74,6 +74,7 @@ To remove OmniBox, delete the folder. Blizzard's window is back at the next star
 28. **Arrow keys** – step through the recipes without the mouse
 29. **Remembers your place** – every profession opens where you left it
 30. **Settings** – decide what opens, shows and is shared
+31. **Consumables** – nearly 800 consumables with price, stock, cooldown and source, restocked with one click
 
 ## Features in detail
 
@@ -144,6 +145,16 @@ To remove OmniBox, delete the folder. Blizzard's window is back at the next star
 <img src="Docs/media/18-vendor-list.gif" width="600" alt="Beside a vendor one click buys all threads and dyes of the shopping list">
 
 </details>
+
+### Consumables
+
+- **Every consumable in one list**: flasks, elixirs, potions, food, weapon oils and poisons, scrolls, bandages, PvP goods, camp items and more
+- **Stock amounts**: set how many you want to have, **SHOP ALL** puts what is missing on the shopping list, **SHOW STOCK** lists only what you set
+- **Prices** from the Auction House or the vendor. What nobody sells shows what the materials it is traded for cost
+- **Details**: where it comes from, which cooldowns it does not share, what it replaces and how many guild members can make it
+- **Filters** for your level, your class and the strongest rank for raids
+
+› Open: **CONSUMABLES** in the title bar
 
 ### Leveling guide 1–300
 
@@ -325,7 +336,7 @@ Type `/obp reset`.
 
 | | |
 |---|---|
-| Version | 2.3.0 |
+| Version | 2.4.0 |
 | Game | World of Warcraft: Forever, interface 16001 |
 | Languages | English, German |
 | Dependencies | none, no embedded libraries |

@@ -239,7 +239,6 @@ function List:Paint()
         local fill, border = selected and C.hover or C.background, selected and C.accent or C.border
         row:SetBackdropColor(fill[1], fill[2], fill[3], fill[4] or 1)
         if not row:IsMouseOver() then row:SetBackdropBorderColor(border[1], border[2], border[3], 1) end
-        for _, edge in ipairs(row.edges) do edge:SetShown(not selected) end
         spec.paint(row, row.data)
         row:Show()
     end
@@ -714,7 +713,8 @@ function UI.Split(page, left, right, spec)
     local function Fit(wanted)
         local room = math.floor((page:GetWidth() or 0) + 0.5) - 8
         if room <= 0 then return end
-        local low = math.min(spec.min or 315, math.floor(room / 2))
+
+        local low = math.min(spec.min or 315, math.max(math.floor(room / 2), room - (spec.rightMin or room)))
         local width = math.floor(TB.Clamp(wanted or room * (tonumber(spec.get()) or spec.default), low,
             math.max(low, room - low)) + 0.5)
         if wanted then spec.set(width / room) end

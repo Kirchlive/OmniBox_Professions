@@ -193,7 +193,7 @@ local function ItemTip(owner, id)
     tip:Show()
 end
 
-local function DetailLines(m)
+local function DetailLines(m, joined)
     local id, lines = m.id, {}
     local f = Facts(id)
     local function add(text, line)
@@ -203,12 +203,17 @@ local function DetailLines(m)
     end
     local function gap() if #lines > 0 then add(" ") end end
 
-    local function units(text, n) if n > 0 then add(text, { amount = tostring(n) }) end end
+    local held = {}
+    local function units(text, n)
+        if n <= 0 then return end
+        if joined then held[#held + 1] = string.format("%d %s", n, (string.gsub(text, ":$", ""))) else add(text, { amount = tostring(n) }) end
+    end
     units(L["Bags:"], TB.BagCount(id))
     units(L["Bank:"], TB.BankCount(id))
     units(L["Mail:"], TB.Auction.InMail(id))
     local _, _, others = TB.AltCount(id)
     for _, other in ipairs(others) do units(other.name .. ":", other.n) end
+    if joined and #held > 0 then add(joined, { value = table.concat(held, ", ") }) end
     gap()
 
     local count = #lines
@@ -257,6 +262,14 @@ local function AddRecipe(detail, recipe)
         onClick = OpenRecipe, tooltip = RecipeTip })
 end
 
+local function Maker(id)
+    local _, spell = TB.DB:GetMaker(id)
+    return R.MakerOf(id) or spell and R.Find(spell)
+end
+
+TB.ItemInfo = { Facts = Facts, Forget = function() wipe(memo) end, Lines = DetailLines, Tip = ItemTip, FillTip = FillItemTip,
+    Maker = Maker, AddRecipe = AddRecipe }
+
 local function PaintDetail(reset)
     local detail, m = page.detail, selectedID and index.byID[selectedID]
     detail:Begin()
@@ -279,8 +292,7 @@ local function PaintDetail(reset)
         tooltip = function(owner) ItemTip(owner, id) end, onIcon = function() TB.InsertLink(id) end })
     UI.SetEnabled(page.shop, not bound, L["Bind on Pickup"])
     detail:Facts(DetailLines(m))
-    local _, spell = TB.DB:GetMaker(id)
-    local maker = R.MakerOf(id) or spell and R.Find(spell)
+    local maker = Maker(id)
     if maker then
         detail:Section(L["Crafted with"])
         AddRecipe(detail, maker)

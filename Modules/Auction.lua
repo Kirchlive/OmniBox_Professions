@@ -251,6 +251,7 @@ local function VendorUnit(itemID)
             or (TB.DB.limitedStock and TB.DB.limitedStock[itemID] == true) or false
         return entry[1] / math.max(1, entry[2] or 1), limited
     end
+    if TB.Consumables then return TB.Consumables.Vendor(itemID) end
 end
 A.VendorUnit = VendorUnit
 
@@ -1061,6 +1062,7 @@ function ScanWanted()
         end
     end
     for id in pairs(catalogue) do want[id] = true end
+    if TB.Consumables then TB.Consumables.Catalogue(want) end
     return want
 end
 

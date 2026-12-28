@@ -128,11 +128,11 @@ function S.HasLabel(label)
     return false
 end
 
-function S.DropLabel(label)
+function S.DropLabel(label, itemID)
     if not label then return 0 end
     local list, dropped = List(), 0
     for id, entry in pairs(list) do
-        if entry.by[label] then
+        if entry.by[label] and (not itemID or id == itemID) then
             entry.by[label] = nil
             dropped = dropped + 1
             if Normalize(entry) <= 0 then list[id] = nil end

@@ -71,6 +71,7 @@ local function WatchedItems()
         for _, reagent in ipairs(recipe and recipe.reagents or {}) do ids[reagent.id] = true end
     end
     if TB.Spec then TB.Spec.Watch(ids) end
+    if TB.Consumables then TB.Consumables.Watch(ids) end
     ids[0] = nil
     return ids
 end

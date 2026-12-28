@@ -1,7 +1,7 @@
 ## Interface: 16001
 ## Title: |cff7dcfffOmniBox|r Professions
 ## Notes: Profession dashboard for WoW Forever: recipes, crafting queue, shopping list with vendor and Auction House buying, and 1-300 leveling guides. Open it with your profession key, the AddOns menu or /obp.
-## Version: 2.3.0
+## Version: 2.4.0
 ## Author: OmniBox Professions contributors
 ## X-License: MIT
 ## Category: Professions
@@ -50,6 +50,7 @@ Data\Recipes.lua
 Data\Specializations.lua
 Data\StatWeights.lua
 Data\Sources.lua
+Data\Consumables.lua
 
 # Modules (logic, no frames of their own except event owners)
 Modules\Session.lua
@@ -79,6 +80,7 @@ Modules\Writs.lua
 Modules\Favor.lua
 Modules\Fishing.lua
 Modules\Gear.lua
+Modules\Consumables.lua
 
 # UI (Widgets and Window before the pages that register into them)
 UI\Widgets.lua
@@ -98,6 +100,7 @@ UI\AuctionDialog.lua
 UI\EnchantTrade.lua
 UI\Trainer.lua
 UI\GuidePage.lua
+UI\Consumables.lua
 UI\Cooldowns.lua
 UI\MarketPage.lua
 UI\SettingsPage.lua

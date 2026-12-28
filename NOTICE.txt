@@ -1,14 +1,14 @@
 OmniBox Professions - notices, attributions and sources
 
 OmniBox Professions is released under the MIT License (LICENSE.txt). The profession data are collected from the sources
-below, combined, checked against each other and written in OmniBox Professions' own format on 2026-12-27. Every source
+below, combined, checked against each other and written in OmniBox Professions' own format on 2026-12-27, the consumables on 2026-12-28. Every source
 allows this use; its licence and credit are kept here. World of Warcraft content belongs to Blizzard Entertainment: these
 licences cover only what each source contributed.
 
 1. Game client of World of Warcraft: Forever, build 1.60.1.71619
    Recipes, reagents, products, skill colours, teaching items, tools, stations, cooldowns, categories, item and zone
    names, skill of herbs and ores, contents of the Merchant's Favor crates. Read from the client and its tables.
-   Used in: Data/Crafts, Learning, Requirements, Facilities, Orders, Rewards, Angling, Supplies and, for names and IDs, in
+   Used in: Data/Crafts, Learning, Requirements, Facilities, Orders, Rewards, Angling, Supplies, Consumables and, for names and IDs, in
    all other data files.
 
 2. EG Link output
@@ -17,17 +17,17 @@ licences cover only what each source contributed.
    Source: https://github.com/JIVESCORP/eg-link-output-wowf. Changed: builds merged, reduced to professions, other format.
    Trainers with skill and price, vendors, quests, loot, gathering and fishing recorded by players of the live game.
    Used in: Data/Teachers, Training, Acquisition, Destinations, RankDestinations, Identities, Supplies, Orders, Angling,
-   Routes.
+   Routes, Consumables.
 
 3. Polestar recordings
    Data from Polestar (https://github.com/Polestar-Guides/polestar), data/codex/recorded.json, licensed under CC BY 4.0
    (https://creativecommons.org/licenses/by/4.0/). Changed: only trusted rows, reduced to professions, other format.
    Vendor goods and drops recorded by players. Nothing else of that repository is used.
-   Used in: Data/Acquisition, Supplies.
+   Used in: Data/Acquisition, Supplies, Consumables.
 
 4. Tradebook community scans (https://github.com/TankerALane/Tradebook)
    MIT License, Copyright (c) 2026 Decoupled Lane Studio. Trainers and vendors recorded by players.
-   Used in: Data/Teachers, Training, Acquisition, Destinations, RankDestinations, Identities, Supplies, Routes.
+   Used in: Data/Teachers, Training, Acquisition, Destinations, RankDestinations, Identities, Supplies, Routes, Consumables.
 
 5. Tylesser - Data (https://github.com/Tylesser/TylesserData)
    MIT License, Copyright (c) 2026 Tylesser. NPCs, trainers, vendors, quests and loot recorded by players.
@@ -36,7 +36,7 @@ licences cover only what each source contributed.
 6. AllTheThings (https://github.com/ATTWoWAddon/AllTheThings), its World of Warcraft: Forever database
    MIT License, Copyright (c) 2026 AllTheThings WoW Addon. Quests, drops, vendors, writs, crates, instances.
    Used in: Data/Acquisition, Destinations, Teachers, Training, RankDestinations, Specializations, Identities, Supplies,
-   Orders, Rewards, Angling, Routes.
+   Orders, Rewards, Angling, Routes, Consumables.
 
    The MIT License of items 4 to 6:
 
@@ -74,6 +74,11 @@ licences cover only what each source contributed.
 10. Base prices (Data/BasePrices.lua)
    Source: Blizzard Entertainment, World of Warcraft Game Data API. Auction House prices at the time of a release, free of
    charge, not used by the addon after 28 days. The file is empty in the source repository.
+
+11. Stacking rules of consumables (Data/Consumables.lua)
+   Own table from the client's effects, compared with the tests published by wowsims (https://github.com/wowsims/forever,
+   MIT License) and RavenTome (https://raventome.com/en/guides/buff-stacking/). Only facts were compared; no text or code
+   of these projects is used.
 
 Thanks to AidVir for the ideas behind the market calculation (https://github.com/AidVir/wow-forever-favor); no code or data
 of that project is used.

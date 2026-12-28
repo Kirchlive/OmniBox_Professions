@@ -342,3 +342,30 @@ for _,event in ipairs({"MARKET_CHANGED","AUCTION_CHANGED"}) do
         end
     end)
 end
+
+T.GuildPage={}
+function T.GuildPage.ShowRecipe(recipe)
+    if not recipe or not T.DB.byKey[recipe.prof] then return false end
+    if T.char.showFavorites or T.char.profession~=recipe.prof then T.Window.SelectProfession(recipe.prof) end
+    T.Window.SetTab("GUILD")
+    T.Window.Show(nil,true)
+    T.Send("GUILD_SHOW_RECIPE",recipe.id)
+    C_Timer.After(0,function() T.Send("GUILD_SHOW_RECIPE",recipe.id) end)
+    return true
+end
+T.Listen("GUILD_SHOW_RECIPE",function(id)
+    if not page or not page:IsVisible() then return end
+    mode,member,query="ALL",nil,""
+    page.search:Reset()
+    selected=nil
+    Refresh("top")
+    for i,d in ipairs(page.left.items) do
+        if d.id==id then
+            selected=d
+            page.left:ScrollTo(i)
+            Details()
+            page.left:Paint()
+            return
+        end
+    end
+end)
