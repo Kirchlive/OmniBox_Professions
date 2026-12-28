@@ -73,7 +73,8 @@ licences cover only what each source contributed.
 
 10. Base prices (Data/BasePrices.lua)
    Source: Blizzard Entertainment, World of Warcraft Game Data API. Auction House prices at the time of a release, free of
-   charge, not used by the addon after 28 days. The file is empty in the source repository.
+   charge, not used by the addon after 28 days. In the release own Auction House scans are merged in. In the source
+   repository the file holds nothing but such an own scan of one market.
 
 11. Stacking rules of consumables (Data/Consumables.lua)
    Own table from the client's effects, compared with the tests published by wowsims (https://github.com/wowsims/forever,

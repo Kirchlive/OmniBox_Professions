@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.4.1 (2026-12-28)
+
+**Prices**
+- Fresh prices for the first start: all 24 markets, evening of 28 December (source: Blizzard Entertainment), merged with own Auction House scans. For every item the price seen last counts.
+- The source code now holds the prices of one market (EU, PvE, Horde) from an own scan. The prices of all markets are in the release.
+
 ## 2.4.0 (2026-12-28)
 
 **New: Consumables**

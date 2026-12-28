@@ -22,7 +22,7 @@ It replaces Blizzard's profession window: recipes and their sources, materials a
 4. Press your profession key, click the minimap button or type `/obp`.
 
 > [!NOTE]
-> Use the zip of a release, not **Code > Download ZIP**: only the release contains the Auction House prices for the first start.
+> Use the zip of a release, not **Code > Download ZIP**: only the release contains the Auction House prices of all markets for the first start. The source holds one own scan (EU, PvE, Horde).
 
 You need World of Warcraft: Forever (interface 16001). No other addon is required.
 
@@ -336,7 +336,7 @@ Type `/obp reset`.
 
 | | |
 |---|---|
-| Version | 2.4.0 |
+| Version | 2.4.1 |
 | Game | World of Warcraft: Forever, interface 16001 |
 | Languages | English, German |
 | Dependencies | none, no embedded libraries |
